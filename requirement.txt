@@ -1,0 +1,11 @@
+numpy 
+pandas 
+mtplotlib 
+seaborn 
+scikit-learn 
+os 
+joblib 
+urllib 
+io 
+request  
+zipfile 
